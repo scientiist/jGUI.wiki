@@ -4,13 +4,32 @@ Many objects within jInterface use the Vector2D object for storing position and 
 ###Construction:
 
 **Vector2D.new(number x, number y)**
+
 Returns a new Vector2D with the given coordinates.
 
 **Vector2D.add(Vector2D a, Vector2D b)**
+
 Returns a new Vector2D, which is the sum of the given arguments.
 
 **Vector2D.subtract(Vector2D a, Vector2D b)**
+
+Returns a new Vector2D, that is the difference of the given arguments.
+
+**Vector2D.multiply(Vector2D a, Vector2D b)**
+
+Returns a new Vector2D that is the product of the given arguments.
+
+**Vector2D.divide(Vector2D a, Vector2D b)**
+
+Returns a new Vector2d, which is the quotient of the given arguments.
+
+
+
 ###Methods:
+
+**Vector2D:GetMagnitude()**
+
+Returns the magnitude of the vector.
 
 ###Properties:
 
