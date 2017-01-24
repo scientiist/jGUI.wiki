@@ -1,4 +1,4 @@
-A  is an object that is used as a container for all interface items.
+A [Menu](https://github.com/j0shgit/jInterface/wiki/Menu) is an object that is used as a container for all interface items.
 
 ##Construction:
 **Menu.new()**
