@@ -44,9 +44,25 @@ Called when the containing Menu wants to update this button.
 ###Usage
 ```lua
 
-local menu = Menu.new()
+local menu = Menu.new() --  create a containing menu
+local button = Button.new() -- create a button as well
 
-local button = Button.new()
+button.BackgroundColor = RGBColor.new(255, 0, 255, 0) -- creates a new RGBColor with a purple color and no transparency.
+button.Size = Vector2D.new(200, 30) -- new size for the button
+
+
+-- you may also redefine how this button renders
+-- however, it is recommended to use the built-in methods and properties for rendering a button
+function button:Render(self)
+
+    -- set the render color to the button's color property
+    love.graphics.setColor(self.BackgroundColor.R, self.BackgroundColor.G, self.BackgroundColor.B, self.BackgroundColor.Alpha)
+
+    love.graphics.rectangle(self.Location.X, self.Location.Y, self.Size.X)
+
+    love.graphics.setColor(self.TextColor.R, self.TextColor.G, self.TextColor.B, self.TextColor.Alpha)
+    love.graphics.print(self.Text, self.Location.X, self.Location.Y)
+end
 
 menu:AddItem(button)
 
