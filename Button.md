@@ -12,13 +12,15 @@ Creates a new Button with default properties.
 
 True if the mouse is currently within the bounds of the Button.
 
-**Vector2D Button.Location**
+**Vector4D Button.Dimensions**
 
-Sets the X and Y coordinates of the Button.
+ * Dimensions.X
+ * Dimensions.Y
+ * Dimensions.W
+ * Dimensions.H
 
-**Vector2D Button.Size**
+Sets the X and Y coordinates of the Button, as well as the width and height.
 
-Sets the X and Y size of the Button.
 
 **RGBColor Button.BackgroundColor**
 
