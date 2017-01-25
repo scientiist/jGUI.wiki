@@ -14,11 +14,6 @@ True if the mouse is currently within the bounds of the Button.
 
 **Vector4D Button.Dimensions**
 
- * Dimensions.X
- * Dimensions.Y
- * Dimensions.W
- * Dimensions.H
-
 Sets the X and Y coordinates of the Button, as well as the width and height.
 
 
