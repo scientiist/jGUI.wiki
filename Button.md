@@ -1,6 +1,6 @@
 A [Button](github.com/j0shgit/jInterface/wiki/Button/) is an object that displays text, similar to a Label, but is different in that it can be clicked.
 
-###Construction
+##Construction
 
 **Button.new()**
 
@@ -27,7 +27,7 @@ Sets the X and Y coordinates of the Button, as well as the width and height.
 
 **Font Button.Font**
 
-###Events
+##Events
 
 **Button:MouseClicked()**
 
@@ -53,7 +53,7 @@ Called when the containing Menu wants to render this button.
 
 Called when the containing Menu wants to update this button.
 
-###Usage
+##Usage
 ```lua
 
 local menu = Menu.new() --  create a containing menu
@@ -79,6 +79,4 @@ end
 menu:AddItem(button)
 
 menu:RemoveItem(button)
-```
-
 ```
