@@ -2,8 +2,9 @@ A [Button](github.com/j0shgit/jInterface/wiki/Button/) is an object that display
 
 ###Construction
 
-###Methods
+**Button.new()**
 
+Creates a new Button with default properties.
 
 ##Properties
 
@@ -13,7 +14,21 @@ True if the mouse is currently within the bounds of the Button.
 
 **Vector2D Button.Location**
 
+Sets the X and Y coordinates of the Button.
+
 **Vector2D Button.Size**
+
+Sets the X and Y size of the Button.
+
+**RGBColor Button.BackgroundColor**
+
+**RGBColor Button.TextColor**
+
+**string Button.Text**
+
+**number Button.FontSize**
+
+**Font Button.Font**
 
 ###Events
 
