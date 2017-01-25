@@ -34,8 +34,10 @@ Returns the magnitude of the vector.
 ###Properties:
 
 ###Usage:
-    local vec = Vector2D.new(5, 20)
+```lua
+local vec = Vector2D.new(5, 20)
 
-    function love.draw()
-        love.graphics.line(0,0, vec.X, vec.Y)
-    end
+function love.draw()
+    love.graphics.line(0,0, vec.X, vec.Y)
+```
+end
