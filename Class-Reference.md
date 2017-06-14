@@ -14,7 +14,7 @@ ScrollableFrame
 
 TriangleFrame
 
-Label
+[Label](https://github.com/scientiist/jInterface/wiki/Label)
 
 Button
 
