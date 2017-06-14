@@ -13,9 +13,9 @@ Creates a new RGBColor, with the given color values.
 
 Creates a new RGBColor, with the given color values and alpha transparency.
 
-##Methods
+## Methods
 
-##Properties
+## Properties
 
 **_number_ RGBColor.r**
 
@@ -33,4 +33,4 @@ Green value of the RGBColor.
 
 Alpha value (transparency) of the RGBColor.
 
-##Usage
+## Usage
