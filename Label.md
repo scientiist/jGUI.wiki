@@ -1,12 +1,8 @@
 Labels are objects used to display text.
 
-## Construction
-
 ## Methods
 
-**_string_ Label:getFont()**
-
-Returns the font of the label.
+**_string_ Label:getFont()** - Returns the font of the label.
 
 **_string_ Label:getText()** - Returns the text that the label is displaying.
 
