@@ -25,7 +25,7 @@ Returns the size of the label.
 
 **_Vector2D_ Label:getPosition()**
 
-Returns the position of the lable.
+Returns the position of the label.
 
 ### Inherited from [GUIObject](https://github.com/scientiist/jGUI/wiki/GUIObject/)
 
