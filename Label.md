@@ -8,96 +8,54 @@ Labels are objects used to display text.
 
 Returns the font of the label.
 
-**_string_ Label:getText()**
+**_string_ Label:getText()** - Returns the text that the label is displaying.
 
-Returns the text that the label is displaying.
+**_RGBColor_ Label:getTextColor()** - Returns the label's text color.
 
-**_RGBColor_ Label:getTextColor()**
+**_AlignMode_ Label:getTextAlign()** - Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
 
-Returns the label's text color.
+**_number_ Label:getTextSize()** - Returns the text size.
 
-**_AlignMode_ Label:getTextAlign()**
+**Label:setFont(_string_ font)** - Sets the font for the label.
 
-Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
+**Label:setText(_string_ text)** - Returns the text that the label is displaying.
 
-**_number_ Label:getTextSize()**
+**Label:setTextColor(_RGBColor_ color)** - Sets the text color of the label.
 
-**Label:setFont(_string_ font)**
+**Label:setTextAlign(_AlignMode_ mode)** - Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
 
-Sets the font for the label.
-
-**Label:setText(_string_ text)**
-
-Returns the text that the label is displaying.
-
-**Label:setTextColor(_RGBColor_ color)**
-
-Sets the text color of the label.
-
-**Label:setTextAlign(_AlignMode_ mode)**
-
-Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
-
-**Label:setTextSize(_number_ size)**
-
-Sets the text size of the label.
+**Label:setTextSize(_number_ size)** - Sets the text size of the label.
 
 
 ### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
 
-**_RGBColor_ Label:getBackgroundColor()**
+**_RGBColor_ Label:getBackgroundColor()** - Returns the background color of the label.
 
-Returns the background color of the label.
+**_number_ Label:getBorder()** - Returns the pixel thickness of the border.
 
-**_number_ Label:getBorder()**
+**_RGBColor_ Label:getBorderColor()** - Returns the color of the border.
 
-Returns the pixel thickness of the border.
+**_Vector2D_ Label:getSize()** - Returns the size of the label.
 
-**_RGBColor_ Label:getBorderColor()**
+**_Vector2D_ Label:getPosition()** - Returns the position of the label.
 
-Returns the color of the border.
+**Label:setBackgroundColor(_RGBColor_ color)** - Sets the background color of the label.
 
-**_Vector2D_ Label:getSize()**
+**Label:setBorder(_number_ pixels)** - Sets the pixel thickness of the border.
 
-Returns the size of the label.
+**Label:setBorderColor(_RGBColor_ color)** - Sets the color of the border.
 
-**_Vector2D_ Label:getPosition()**
+**Label:setSize(_Vector2D_ size)** - Sets the size of the label.
 
-Returns the position of the label.
-
-**Label:setBackgroundColor(_RGBColor_ color)**
-
-Sets the background color of the label.
-
-**Label:setBorder(_number_ pixels)**
-
-Sets the pixel thickness of the border.
-
-**Label:setBorderColor(_RGBColor_ color)**
-
-Sets the color of the border.
-
-**Label:setSize(_Vector2D_ size)**
-
-Sets the size of the label.
-
-**Label:setPosition(_Vector2D_ pos)**
-
-Sets the position of the label.
+**Label:setPosition(_Vector2D_ pos)** - Sets the position of the label.
 
 ### Inherited from [GUIObject](https://github.com/scientiist/jGUI/wiki/GUIObject/)
 
-**_table_ Label:getChildren()**
+**_table_ Label:getChildren()** - Returns all of the object's children.
 
-Returns all of the object's children.
+**_GUIObject_ Label:getParent()** - Returns the parent of the object.
 
-**_GUIObject_ Label:getParent()**
-
-Returns the parent of the object.
-
-**Label:setParent(GUIObject parent)**
-
-Sets the parent of the object.
+**Label:setParent(GUIObject parent)** - Sets the parent of the object.
 
 
 ## Usage
