@@ -1,4 +1,4 @@
-These are the objects in jGUI that are used to build an interface. Most of them also use the built-in jGUI [datatypes](https://github.com/scientiist/jInterface/wiki/Datatypes).
+These are the objects in jGUI that are used to build an interface. Most of them also use the built-in jGUI [datatypes](https://github.com/scientiist/jInterface/wiki/Datatype-Reference).
 
 # Classes
 To create a new class, call the name of the class as a method, i.e `GUIContainer()`
