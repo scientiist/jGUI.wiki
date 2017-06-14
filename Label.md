@@ -12,7 +12,7 @@ Returns the text that the label is displaying.
 ### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
 
 ### Inherited from [GUIObject](https://github.com/scientiist/jGUI/wiki/GUIObject/)
-___
+>
 **_table_ Label:getChildren()**
 
 Returns all of the object's children.
@@ -25,5 +25,5 @@ Returns the parent of the object.
 
 Sets the parent of the object.
 
-___
+>
 ## Usage
