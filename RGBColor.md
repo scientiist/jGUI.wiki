@@ -1,6 +1,6 @@
 A RGBColor is an object that holds an RGB color value, as well as an alpha transparency.
 
-### Construction
+## Construction
 **RGBColor.new()**
 
 Creates a new RGBColor, which is black and opaque by default.
