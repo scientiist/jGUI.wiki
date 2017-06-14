@@ -6,7 +6,7 @@ Labels are objects used to display text.
 
 **_string_ Label:getText()**
 
-**_RGBColor Label:getTextColor()**
+**_RGBColor_ Label:getTextColor()**
 
 **_AlignMode_ Label:getTextAlign()**
 
