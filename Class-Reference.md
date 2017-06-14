@@ -5,8 +5,8 @@ To create a new class, call the name of the class as a method, i.e `GUIContainer
 
 `local menu = GUIContainer()`
 
-##Reference
-```
+## Reference
+
 [GUIObject](https://github.com/scientiist/jInterface/wiki/GUIObject)
 
 [GUIContainer](https://github.com/scientiist/jInterface/wiki/GUIContainer)
@@ -20,9 +20,6 @@ To create a new class, call the name of the class as a method, i.e `GUIContainer
 [Label](https://github.com/scientiist/jInterface/wiki/Label)
 
 [Button](https://github.com/scientiist/jInterface/wiki/Button)
-
 [Image](https://github.com/scientiist/jInterface/wiki/Image)
-
 [InputBox](https://github.com/scientiist/jInterface/wiki/InputBox)
 
-```
