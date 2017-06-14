@@ -11,8 +11,24 @@ Returns the text that the label is displaying.
 
 ### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
 
+**_number_ Label:getBorder()**
+
+Returns the pixel thickness of the border.
+
+**_RGBColor_ Label:getBorderColor**
+
+Returns the color of the border.
+
+**_Vector2D_ Label:getSize()**
+
+Returns the size of the label.
+
+**_Vector2D_ Label:getPosition()**
+
+Returns the position of the lable.
+
 ### Inherited from [GUIObject](https://github.com/scientiist/jGUI/wiki/GUIObject/)
->
+
 **_table_ Label:getChildren()**
 
 Returns all of the object's children.
@@ -25,5 +41,5 @@ Returns the parent of the object.
 
 Sets the parent of the object.
 
->
+
 ## Usage
