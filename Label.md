@@ -6,6 +6,12 @@ Labels are objects used to display text.
 
 **_string_ Label:getText()**
 
+**_RGBColor Label:getTextColor()**
+
+**_AlignMode_ Label:getTextAlign()**
+
+Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
+
 Returns the text that the label is displaying.
 
 
