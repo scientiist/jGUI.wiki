@@ -4,6 +4,8 @@ Labels are objects used to display text.
 
 ## Methods
 
+**_string_ Label:getFont()**
+
 **_string_ Label:getText()**
 
 Returns the text that the label is displaying.
@@ -14,7 +16,21 @@ Returns the text that the label is displaying.
 
 Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
 
+**_number_ Label:getTextSize()**
 
+**Label:setFont(_string_ font)**
+
+**Label:setText(_string_ text)**
+
+Returns the text that the label is displaying.
+
+**Label:setTextColor(_RGBColor_ color)**
+
+**Label:setTextAlign(_AlignMode_ mode)**
+
+Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
+
+**Label:setTextSize(_number_ size)**
 
 
 ### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
