@@ -25,33 +25,33 @@ Labels are objects used to display text.
 
 ### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
 
-**_RGBColor_ Label:getBackgroundColor()** - Returns the background color of the label.
+_RGBColor_ **getBackgroundColor**() - Returns the background color of the Frame.
 
-**_number_ Label:getBorder()** - Returns the pixel thickness of the border.
+_number_ **getBorder**() - Returns the pixel thickness of the border.
 
-**_RGBColor_ Label:getBorderColor()** - Returns the color of the border.
+_RGBColor_ **getBorderColor**() - Returns the color of the border.
 
-**_Vector2D_ Label:getSize()** - Returns the size of the label.
+_Vector2D_ **getSize**() - Returns the size of the Frame.
 
-**_Vector2D_ Label:getPosition()** - Returns the position of the label.
+_Vector2D_ **getPosition**() - Returns the position of the Frame.
 
-**Label:setBackgroundColor(_RGBColor_ color)** - Sets the background color of the label.
+**setBackgroundColor**(_RGBColor_ color) - Sets the background color of the Frame.
 
-**Label:setBorder(_number_ pixels)** - Sets the pixel thickness of the border.
+**setBorder**(_number_ pixels) - Sets the pixel thickness of the border.
 
-**Label:setBorderColor(_RGBColor_ color)** - Sets the color of the border.
+**setBorderColor**(_RGBColor_ color) - Sets the color of the border.
 
-**Label:setSize(_Vector2D_ size)** - Sets the size of the label.
+**setSize**(_Vector2D_ size) - Sets the size of the Frame.
 
-**Label:setPosition(_Vector2D_ pos)** - Sets the position of the label.
+**setPosition**(_Vector2D_ pos) - Sets the position of the Frame.
 
 ### Inherited from [GUIObject](https://github.com/scientiist/jGUI/wiki/GUIObject/)
 
-**_table_ Label:getChildren()** - Returns all of the object's children.
+_table_ **getChildren**() - Returns all of the object's children.
 
-**_GUIObject_ Label:getParent()** - Returns the parent of the object.
+_GUIObject_ **getParent**() - Returns the parent of the object.
 
-**Label:setParent(GUIObject parent)** - Sets the parent of the object.
+**setParent**(GUIObject parent) - Sets the parent of the object.
 
 
 ## Usage
