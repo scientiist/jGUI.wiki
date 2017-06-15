@@ -53,5 +53,12 @@ _GUIObject_ **getParent**() - Returns the parent of the object.
 
 **setParent**(GUIObject parent) - Sets the parent of the object.
 
+## Events
+
+### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
+
+**mouseEnterEvent**() - Fired when the mouse moves inside the GUI.
+
+**mouseLeaveEvent**() - Fired when the mouse moves outside of the GUI.
 
 ## Usage
