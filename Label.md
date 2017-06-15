@@ -2,25 +2,25 @@ Labels are objects used to display text.
 
 ## Methods
 
-**_string_ Label:getFont()** - Returns the font of the label.
+_string_ **getFont**() - Returns the font of the label.
 
-**_string_ Label:getText()** - Returns the text that the label is displaying.
+_string_ **getText**() - Returns the text that the label is displaying.
 
-**_RGBColor_ Label:getTextColor()** - Returns the label's text color.
+_RGBColor_ **getTextColor**() - Returns the label's text color.
 
-**_AlignMode_ Label:getTextAlign()** - Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
+_AlignMode_ **getTextAlign**() - Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
 
-**_number_ Label:getTextSize()** - Returns the text size.
+_number_ **getTextSize**() - Returns the text size.
 
-**Label:setFont(_string_ font)** - Sets the font for the label.
+**setFont**(_string_ font) - Sets the font for the label.
 
-**Label:setText(_string_ text)** - Returns the text that the label is displaying.
+**setText**(_string_ text) - Returns the text that the label is displaying.
 
-**Label:setTextColor(_RGBColor_ color)** - Sets the text color of the label.
+**setTextColor**(_RGBColor_ color) - Sets the text color of the label.
 
-**Label:setTextAlign(_AlignMode_ mode)** - Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
+**setTextAlign**(_AlignMode_ mode) - Returns the AlignMode for the text. [Love2D Wiki](https://love2d.org/wiki/AlignMode)
 
-**Label:setTextSize(_number_ size)** - Sets the text size of the label.
+**setTextSize**(_number_ size) - Sets the text size of the label.
 
 
 ### Inherited from [Frame](https://github.com/scientiist/jGUI/wiki/Frame/)
