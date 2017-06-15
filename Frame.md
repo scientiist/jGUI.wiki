@@ -28,3 +28,8 @@ _GUIObject_ **getParent**() - Returns the parent of the object.
 
 **setParent**(GUIObject parent) - Sets the parent of the object.
 
+## Events
+
+**mouseEnterEvent**() - Fired when the mouse moves into the GUI.
+
+**mouseLeaveEvent**() - Fired when the mouse moves out of the GUI.
