@@ -56,3 +56,14 @@ _GUIObject_ **getParent**() - Returns the parent of the object.
 **setParent**(GUIObject parent) - Sets the parent of the object.
 
 ## Events
+
+
+**mouseDownEvent**() - Fired when the mouse clicks the GUI.
+
+**mouseUpEvent**() - Fired when the mouse releases it's click on the GUI.
+
+### Inherited from Frame
+
+**mouseEnterEvent**() - Fired when the mouse moves inside the GUI.
+
+**mouseLeaveEvent**() - Fired when the mouse moves outside of the GUI.
