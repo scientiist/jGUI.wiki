@@ -1,7 +1,7 @@
 ## Methods
 
-table Frame:getChildren() - Returns all of the object's children.
+_*table* GUIObject:getChildren()_ - Returns all of the object's children.
 
-GUIObject Frame:getParent() - Returns the parent of the object.
+**_GUIObject_ GUIObject:getParent()** - Returns the parent of the object.
 
-Frame:setParent(GUIObject parent) - Sets the parent of the object.
+GuiObject:setParent(GUIObject parent)** - Sets the parent of the object.
