@@ -2,6 +2,8 @@ A Button is an object that displays text, similar to a Label, but is different i
 
 ## Methods
 
+### Inherited from [Label](https://github.com/scientiist/jGUI/wiki/Label/)
+
 _string_ **getFont**() - Returns the font of the button.
 
 _string_ **getText**() - Returns the text that the button is displaying.
